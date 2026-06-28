@@ -1,0 +1,127 @@
+:root {
+  --primary: #0d6efd;
+  --dark: #1a1a2e;
+  --accent: #e94560;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+  min-height: 100vh;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.5rem;
+}
+
+.hero-section {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  color: white;
+  padding: 80px 0;
+}
+
+.product-card {
+  transition: transform 0.2s, box-shadow 0.2s;
+  border: none;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+}
+
+.product-img {
+  height: 200px;
+  object-fit: cover;
+  background: #e9ecef;
+}
+
+.price-tag {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.discount-price {
+  text-decoration: line-through;
+  color: #6c757d;
+  font-size: 0.9rem;
+}
+
+.badge-featured {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+.cart-badge {
+  font-size: 0.65rem;
+  position: absolute;
+  top: -5px;
+  right: -10px;
+}
+
+footer {
+  background: var(--dark);
+  color: #adb5bd;
+  padding: 40px 0 20px;
+  margin-top: auto;
+}
+
+.page-container {
+  min-height: calc(100vh - 200px);
+}
+
+.loading-spinner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 300px;
+}
+
+.admin-sidebar {
+  min-height: calc(100vh - 56px);
+  background: var(--dark);
+}
+
+.admin-sidebar .nav-link {
+  color: #adb5bd;
+  border-radius: 8px;
+  margin-bottom: 4px;
+}
+
+.admin-sidebar .nav-link:hover,
+.admin-sidebar .nav-link.active {
+  background: rgba(255,255,255,0.1);
+  color: white;
+}
+
+.stat-card {
+  border-left: 4px solid var(--primary);
+}
+
+.stat-card.warning { border-left-color: #ffc107; }
+.stat-card.danger { border-left-color: #dc3545; }
+.stat-card.success { border-left-color: #198754; }
+
+.filter-sidebar {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.order-status {
+  font-size: 0.85rem;
+  padding: 4px 12px;
+  border-radius: 20px;
+}
+
+.status-pending { background: #fff3cd; color: #856404; }
+.status-confirmed { background: #cfe2ff; color: #084298; }
+.status-processing { background: #e2e3e5; color: #41464b; }
+.status-shipped { background: #d1e7dd; color: #0f5132; }
+.status-delivered { background: #d1e7dd; color: #0a3622; }
+.status-cancelled { background: #f8d7da; color: #842029; }
